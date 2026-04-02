@@ -1,0 +1,26 @@
+[Unit]
+Description=CQP MCP Server (SSE)
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/cqp-mcp-server
+EnvironmentFile=/opt/cqp-mcp-server/.env
+ExecStart=/opt/cqp-mcp-server/.venv/bin/python cqp_server.py
+Restart=on-failure
+RestartSec=5
+
+# Security hardening
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/opt/cqp-mcp-server
+ReadOnlyPaths=/data/cqpweb/data/registry
+
+# Logging
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=cqp-mcp
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "cqp-corpus": {
+      "type": "sse",
+      "url": "https://corpus.zisu.edu.cn/mcp/sse",
+      "headers": {
+        "Authorization": "Bearer YOUR_TOKEN_HERE"
+      }
+    }
+  }
+}

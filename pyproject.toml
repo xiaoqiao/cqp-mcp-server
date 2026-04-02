@@ -1,0 +1,12 @@
+[project]
+name = "cqp-mcp-server"
+version = "0.1.0"
+description = "MCP server for CQP corpus queries — agent-driven corpus linguistics"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    { name = "Yu Jia", email = "yujia@zisu.edu.cn" },
+]
+dependencies = [
+    "mcp[cli]>=1.26.0",
+]
