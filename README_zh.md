@@ -1,6 +1,6 @@
 # CQP MCP Server
 
-基于 [MCP 协议](https://modelcontextprotocol.io/)的 [CQP](https://cwb.sourceforge.io/) 语料库查询服务器。让 AI Agent（如 Claude）能够自主查询、统计和分析标注语料库，实现 **Agent 驱动的语料库语言学研究**。
+基于 [MCP 协议](https://modelcontextprotocol.io/)的 [CQP](https://cwb.sourceforge.io/) 语料库查询服务器。让任何兼容 MCP 的 AI Agent 能够自主查询、统计和分析标注语料库，实现 **Agent 驱动的语料库语言学研究**。
 
 ## 可用语料库
 
@@ -12,7 +12,7 @@
 ## 快速接入
 
 1. **获取 Token** -- 发邮件至 `yujia@zisu.edu.cn` 或在本仓库提 issue
-2. **在 MCP 客户端中添加配置**（以 Claude Code 的 `.mcp.json` 为例）：
+2. **在 MCP 客户端中添加配置**（如 `.mcp.json`）：
 
 ```json
 {

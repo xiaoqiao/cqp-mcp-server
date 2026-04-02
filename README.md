@@ -1,6 +1,6 @@
 # CQP MCP Server
 
-An [MCP](https://modelcontextprotocol.io/) server that gives AI agents direct access to [CWB/CQP](https://cwb.sourceforge.io/) corpora. Built for **agent-driven corpus linguistics** -- let Claude (or any MCP client) query, count, and analyze annotated text corpora autonomously.
+An [MCP](https://modelcontextprotocol.io/) server that gives AI agents direct access to [CWB/CQP](https://cwb.sourceforge.io/) corpora. Built for **agent-driven corpus linguistics** -- let any MCP-compatible AI agent query, count, and analyze annotated text corpora autonomously.
 
 ## Available Corpora
 
@@ -12,7 +12,7 @@ An [MCP](https://modelcontextprotocol.io/) server that gives AI agents direct ac
 ## Quick Start
 
 1. **Get a token** -- email `yujia@zisu.edu.cn` or open an issue.
-2. **Add to your MCP client config** (e.g. `.mcp.json` for Claude Code):
+2. **Add to your MCP client config** (e.g. `.mcp.json`):
 
 ```json
 {
