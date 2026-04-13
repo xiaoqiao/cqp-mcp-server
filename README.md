@@ -238,6 +238,22 @@ systemctl enable --now cqp-mcp
 
 This project is developed at [Zhejiang International Studies University](https://www.zisu.edu.cn/) (ZISU). It is part of ongoing research into agent-driven corpus linguistics, exploring how AI agents can autonomously conduct corpus-based language research.
 
+## Citation
+
+If you use this project in your research, please cite:
+
+> Jia Yu, Weiwei Yu, Pengfei Xiao, Fukun Xing. *Agent-Driven Corpus Linguistics: A Framework for Autonomous Linguistic Discovery*. arXiv:2604.07189, 2026. [[Paper]](https://arxiv.org/abs/2604.07189)
+
+```bibtex
+@article{yu2026agent,
+  title={Agent-Driven Corpus Linguistics: A Framework for Autonomous Linguistic Discovery},
+  author={Yu, Jia and Yu, Weiwei and Xiao, Pengfei and Xing, Fukun},
+  journal={arXiv preprint arXiv:2604.07189},
+  year={2026},
+  doi={10.48550/arXiv.2604.07189}
+}
+```
+
 ## License
 
 MIT

@@ -238,6 +238,22 @@ systemctl enable --now cqp-mcp
 
 本项目由[浙江外国语学院](https://www.zisu.edu.cn/)（ZISU）开发，是 Agent 驱动语料库语言学研究的一部分，探索 AI Agent 如何自主开展基于语料库的语言研究。
 
+## 引用
+
+如果您在研究中使用了本项目，请引用：
+
+> Jia Yu, Weiwei Yu, Pengfei Xiao, Fukun Xing. *Agent-Driven Corpus Linguistics: A Framework for Autonomous Linguistic Discovery*. arXiv:2604.07189, 2026. [[论文链接]](https://arxiv.org/abs/2604.07189)
+
+```bibtex
+@article{yu2026agent,
+  title={Agent-Driven Corpus Linguistics: A Framework for Autonomous Linguistic Discovery},
+  author={Yu, Jia and Yu, Weiwei and Xiao, Pengfei and Xing, Fukun},
+  journal={arXiv preprint arXiv:2604.07189},
+  year={2026},
+  doi={10.48550/arXiv.2604.07189}
+}
+```
+
 ## 许可证
 
 MIT
