@@ -172,6 +172,66 @@ group A matchend word by match text_period
 - Cite: De Smet, Flach, Tyrkko & Diller (2015)
 """,
     },
+    "EUROPARL": {
+        "field_mapping": """
+## Positional Attributes (token-level)
+
+| CQP Field | Content              | Example Values        | Query Example          |
+|-----------|---------------------|-----------------------|------------------------|
+| word      | Word form           | very, the, Parliament | [word="very"]          |
+| tag       | Fine POS (Penn TB)  | JJ, RB, NN, VBZ, IN  | [tag="JJ"]             |
+| lemma     | Lemma               | very, be, run         | [lemma="be"]           |
+| pos       | Coarse POS (spaCy)  | ADJ, ADV, NOUN, VERB  | [pos="ADJ"]            |
+| deprel    | Dependency relation | advmod, nsubj, ROOT   | [deprel="advmod"]      |
+| dep_head  | Head word (in dep)  | (the head word)       | [dep_head="go"]        |
+| ner       | Named Entity (NER)  | PERSON, GPE, ORG      | [ner="PERSON"]         |
+
+## Text-level Metadata
+- text_id — unique speech segment ID (e.g. "ep_00_01_17_001")
+- text_date — debate date (e.g. "2000-01-17")
+- text_year — year (e.g. "2000", useful for diachronic queries)
+- text_speaker — speaker name (e.g. "The President", "Martin Schulz")
+- text_language — original language of the speech (EN, DE, FR, ES, IT, NL, etc.)
+- text_chapter — chapter/topic number within a day's session
+
+## Structural Boundaries
+- s — sentence boundary
+
+## Common Query Patterns
+
+```cql
+// Intensifier + adjective
+[word="very"] [pos="ADJ"]
+
+// Search by lemma
+[lemma="democracy"]
+
+// By speaker (use DOT in :: constraints)
+[word="very"] [pos="ADJ"] :: match.text_speaker="The President"
+
+// Frequency by year (use SPACE in group commands)
+group A matchend word by match text_year
+
+// Filter by year
+[word="very"] [pos="ADJ"] :: match.text_year="2005"
+
+// Only original English speeches (not translations)
+[word="very"] [pos="ADJ"] :: match.text_language="EN"
+
+// Frequency by speaker language (native vs translated)
+group A matchend word by match text_language
+```
+""",
+        "category_attr": "text_language",
+        "notes": """- European Parliament Proceedings v7 (English)
+- ~54 million tokens
+- Time span: 1996-2011
+- Formal political discourse (parliamentary debates)
+- Metadata: speaker, date, original language
+- text_language field enables translationese analysis (EN = original, others = translated)
+- Cite: Koehn (2005). Europarl: A Parallel Corpus for Statistical Machine Translation. MT Summit.
+""",
+    },
 }
 
 # CQP syntax notes (shared across all corpora)
